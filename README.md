@@ -6,10 +6,10 @@ O **ClimaPlay** é uma plataforma web educacional interativa desenvolvida para a
 
 ## ✨ Funcionalidades
 
-- **Player de Vídeo Customizado:** Controles construídos do zero em HTML, CSS e JavaScript (sem depender da interface nativa do navegador), incluindo botão de Play/Pause/Recomeçar, contador de tempo com precisão em centésimos (`MM:SS:CC`) e barra de progresso interativa com suporte a clique, arrasto (*Pointer Events*) e navegação via teclado (`Setas Esquerda/Direita`).
+- **Player de Vídeo Customizado:** Controles construídos do zero em HTML, CSS e JavaScript, incluindo botão de Play/Pause/Recomeçar, contador de tempo no formato `MM:SS:CC` e barra de progresso interativa com suporte a clique, arrasto e navegação por teclado.
 - **Transcrição Interativa e Sincronizada:** Painel lateral com a transcrição completa da aula dividida por blocos de tempo (`data-time`). Conforme o vídeo avança, a fala correspondente recebe destaque visual e o painel rola automaticamente.
-- **Navegação por Fala:** Ao clicar em qualquer parágrafo da transcrição, o vídeo salta instantaneamente para o segundo exato daquela explicação.
-- **Design Responsivo:** Layout em CSS Grid que se adapta tanto a telas desktop quanto a dispositivos móveis.
+- **Navegação por Fala:** Ao clicar em qualquer trecho da transcrição, o vídeo salta diretamente para o ponto correspondente da explicação.
+- **Design Responsivo:** Layout que se adapta tanto a telas desktop quanto a dispositivos móveis.
 
 ---
 
