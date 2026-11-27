@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ClimaPlay | Entendendo o El Niño</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <span class="logo-icon">🌍</span>
+                <h2>Clima<span>Play</span></h2>
+            </div>
+
+            <div class="nav-label">
+                PLATAFORMA DE APRENDIZADO
+            </div>
+
+        </nav>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+
+    <main>
+
+        <section class="intro">
+
+            <div class="category">
+                CIÊNCIA • CLIMATOLOGIA
+            </div>
+
+            <h1>Entendendo o fenômeno El Niño</h1>
+
+            <p>
+                Descubra como o aquecimento das águas do Oceano
+                Pacífico influencia o clima e altera os padrões
+                meteorológicos em diferentes regiões do planeta.
+            </p>
+
+        </section>
+
+        <!-- PLAYER E TRANSCRIÇÃO -->
+
+        <section class="content">
+
+            <!-- VÍDEO -->
+
+            <div class="video-area">
+
+                <!-- Sem o atributo "controls": a barra nativa do Chrome não aparece -->
+                <video
+                    id="player"
+                    preload="metadata"
+                    playsinline
+                    webkit-playsinline
+                    disablepictureinpicture
+                    controlslist="nodownload noplaybackrate nofullscreen"
+                >
+                    <source src="videos/el-nino.mp4" type="video/mp4">
+                    Seu navegador não suporta vídeos.
+                </video>
+
+                <div class="video-info">
+
+                    <h2>O fenômeno El Niño</h2>
+
+                    <p>
+                        Aula em vídeo • Climatologia e mudanças climáticas
+                    </p>
+
+                </div>
+
+                <!-- CONTROLES (desenhados do zero) -->
+
+                <div class="controls">
+
+                    <div class="control-buttons">
+
+                        <button id="playBtn">
+                            ▶ Play
+                        </button>
+
+                        <span id="time">
+                            00:00:00 / 00:00:00
+                        </span>
+
+                    </div>
+
+                    <!-- Barra de tempo feita com div (sem input nativo) -->
+                    <div
+                        class="bar"
+                        id="bar"
+                        role="slider"
+                        tabindex="0"
+                        aria-label="Progresso do vídeo"
+                        aria-valuemin="0"
+                        aria-valuemax="100"
+                        aria-valuenow="0"
+                    >
+                        <div class="track">
+                            <div class="fill" id="fill"></div>
+                            <div class="knob" id="knob"></div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- TRANSCRIÇÃO -->
+
+            <aside class="transcription">
+
+                <div class="transcription-header">
+
+                    <h2>Transcrição da aula</h2>
+
+                    <p>
+                        Clique em uma fala para acessar o momento do vídeo.
+                    </p>
+
+                </div>
+
+                <div class="transcription-content" id="transcript">
+
+                    <div class="line" data-time="1.1">
+                        <span class="timestamp">00:01</span>
+                        Tempestades e inundações, secas e queimadas e o impacto sobre dezenas de milhões de pessoas no mundo todo.
+                    </div>
+
+                    <div class="line" data-time="8.73">
+                        <span class="timestamp">00:08</span>
+                        De tempos em tempos, os jornais noticiam as consequências de um fenômeno global cuja origem a ciência ainda não explicou completamente: o El Niño.
+                    </div>
+
+                    <div class="line" data-time="20.79">
+                        <span class="timestamp">00:20</span>
+                        Para entender o que acontece durante o El Niño, a gente tem que primeiro examinar a interação entre o oceano e a atmosfera no Pacífico Equatorial.
+                    </div>
+
+                    <div class="line" data-time="28.77">
+                        <span class="timestamp">00:28</span>
+                        Em condições normais, os ventos alísios no oceano Pacífico carregam a água que foi aquecida pelo sol em direção a oeste.
+                    </div>
+
+                    <div class="line" data-time="36.12">
+                        <span class="timestamp">00:36</span>
+                        Lá, a água é literalmente empilhada. O nível do mar é até 20 centímetros mais alto na Ásia do que na América do Sul.
+                    </div>
+
+                    <div class="line" data-time="44.76">
+                        <span class="timestamp">00:44</span>
+                        O calor é transferido, então, da água para o ar, mais leve e úmido. Esse ar aquecido sobe e condensa, ocasionando chuvas na região.
+                    </div>
+
+                    <div class="line" data-time="52.71">
+                        <span class="timestamp">00:52</span>
+                        Enquanto isso, ao longo da costa da América do Sul, as águas mais frias do fundo são puxadas para a superfície, um fenômeno chamado de ressurgência.
+                    </div>
+
+                    <div class="line" data-time="61.98">
+                        <span class="timestamp">01:01</span>
+                        O El Niño acontece quando esse equilíbrio é alterado. Ele pode enfraquecer ou até mesmo reverter essa dinâmica.
+                    </div>
+
+                    <div class="line" data-time="67.65">
+                        <span class="timestamp">01:07</span>
+                        Ou seja, a água mais quente, que era transportada para o oeste, se desloca em direção à América do Sul, e as chuvas na região também se aproximam do continente.
+                    </div>
+
+                    <div class="line" data-time="76.14">
+                        <span class="timestamp">01:16</span>
+                        A quantidade de energia desviada nesse evento é enorme, na ordem de 1,6 milhão de joules.
+                    </div>
+
+                    <div class="line" data-time="81.96">
+                        <span class="timestamp">01:21</span>
+                        Isso equivale a 10.000 usinas de Itaipu, ou dez vezes a produção de energia de todos os países do mundo por ano.
+                    </div>
+
+                    <div class="line" data-time="88.86">
+                        <span class="timestamp">01:28</span>
+                        Um dos impactos é o enfraquecimento da ressurgência na costa do Peru.
+                    </div>
+
+                    <div class="line" data-time="92.85">
+                        <span class="timestamp">01:32</span>
+                        Esse fenômeno normalmente traz águas frias e ricas em nutrientes do oceano profundo para a superfície.
+                    </div>
+
+                    <div class="line" data-time="98.37">
+                        <span class="timestamp">01:38</span>
+                        Isso afeta a pesca da região e, em consequência, os pescadores sul-americanos, que inclusive batizaram o fenômeno.
+                    </div>
+
+                    <div class="line" data-time="106.05">
+                        <span class="timestamp">01:46</span>
+                        A alta das temperaturas do oceano e a escassez de peixes se dão no verão do hemisfério sul, época do Natal.
+                    </div>
+
+                    <div class="line" data-time="115.65">
+                        <span class="timestamp">01:55</span>
+                        No Brasil, o El Niño costuma produzir um aumento das temperaturas médias em todas as regiões, principalmente no Sudeste e Centro-Oeste.
+                    </div>
+
+                    <div class="line" data-time="121.37">
+                        <span class="timestamp">02:01</span>
+                        As chuvas tendem a se intensificar na região Sul e a diminuir no Norte e Nordeste, aumentando as secas e queimadas.
+                    </div>
+
+                    <div class="line" data-time="128.97">
+                        <span class="timestamp">02:08</span>
+                        Mas o fenômeno oposto ao El Niño também pode ocorrer. É chamado La Niña.
+                    </div>
+
+                    <div class="line" data-time="133.19">
+                        <span class="timestamp">02:13</span>
+                        Isso acontece quando os ventos alísios se fortalecem, intensificando o transporte de água em direção à Ásia.
+                    </div>
+
+                    <div class="line" data-time="140.48">
+                        <span class="timestamp">02:20</span>
+                        Por sua vez, a ressurgência aumenta na costa americana.
+                    </div>
+
+                    <div class="line" data-time="143.89">
+                        <span class="timestamp">02:23</span>
+                        Esses modos de funcionamento se alternam de uma maneira quase periódica, a cada dois a oito anos.
+                    </div>
+
+                    <div class="line" data-time="150.14">
+                        <span class="timestamp">02:30</span>
+                        O clima é um sistema caótico e muito complexo. O mecanismo que controla as alterações entre El Niño e La Niña ainda não foi completamente entendido.
+                    </div>
+
+                    <div class="line" data-time="158.78">
+                        <span class="timestamp">02:38</span>
+                        Ainda não conseguimos prever quando eles vão acontecer. O fato é que eles estão aí há alguns milhares, possivelmente milhões de anos, sem a interferência do homem.
+                    </div>
+
+                    <div class="line" data-time="167.57">
+                        <span class="timestamp">02:47</span>
+                        Mas estudos recentes indicam que as mudanças climáticas que estamos vivendo podem aumentar sua frequência.
+                    </div>
+
+                    <div class="line" data-time="172.7">
+                        <span class="timestamp">02:52</span>
+                        Vamos olhar este gráfico. A partir da temperatura média da superfície dos oceanos, é possível medir a intensidade e a ocorrência dos eventos.
+                    </div>
+
+                    <div class="line" data-time="181.25">
+                        <span class="timestamp">03:01</span>
+                        Se a região estiver mais quente do que a média, a água aquecida não está sendo transportada para o oeste: é o El Niño que está em vigência.
+                    </div>
+
+                    <div class="line" data-time="189.02">
+                        <span class="timestamp">03:09</span>
+                        Se ela está mais fria, é La Niña.
+                    </div>
+
+                    <div class="line" data-time="192.35">
+                        <span class="timestamp">03:12</span>
+                        Neste outro gráfico, fica evidente a influência dos El Niños e das La Niñas na temperatura global.
+                    </div>
+
+                    <div class="line" data-time="196.85">
+                        <span class="timestamp">03:16</span>
+                        Podemos ver que o ano mais quente de cada década geralmente é um ano de El Niño, e o mais frio, um ano de La Niña.
+                    </div>
+
+                    <div class="line" data-time="203.8">
+                        <span class="timestamp">03:23</span>
+                        Destacam-se os eventos de 82 e 97.
+                    </div>
+
+                    <div class="line" data-time="207.77">
+                        <span class="timestamp">03:27</span>
+                        Milhares de pessoas morreram e bilhões de dólares em prejuízos foram causados.
+                    </div>
+
+                    <div class="line" data-time="211.66">
+                        <span class="timestamp">03:31</span>
+                        No final de 2014 começou o que seria o mais forte El Niño já registrado, que se estendeu até o começo de 2016, ano que, aliás, bateu o recorde de mais quente já registrado na história.
+                    </div>
+
+                    <div class="line" data-time="224.56">
+                        <span class="timestamp">03:44</span>
+                        Gostou da nossa explicação? Então dê um like e inscreva-se em nosso canal.
+                    </div>
+
+                    <div class="line" data-time="229.07">
+                        <span class="timestamp">03:49</span>
+                        Lá você encontra mais vídeos sobre ciência e pode se manter atualizado sobre o que acontece no Brasil e no mundo.
+                    </div>
+
+                    <div class="line" data-time="235.1">
+                        <span class="timestamp">03:55</span>
+                        Visite o site do Nexo Jornal.
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+
+    <footer>
+        ClimaPlay © 2026 — Aprendendo sobre o clima e o planeta.
+    </footer>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
